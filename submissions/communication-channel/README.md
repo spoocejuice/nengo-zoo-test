@@ -20,3 +20,4 @@ nengo communication_channel.py
 ## License
 
 GPLv2 (see `LICENSE`).
+#SWAWS
